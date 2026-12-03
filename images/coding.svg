@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#1e1e2e"/>
+  <g fill="#7ee787" stroke="#7ee787">
+    <text x="200" y="175" font-family="Consolas, 'Courier New', monospace" font-size="110" font-weight="bold" text-anchor="middle" stroke="none">&lt;/&gt;</text>
+  </g>
+  <text x="200" y="275" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#7ee787" text-anchor="middle">Coding</text>
+</svg>

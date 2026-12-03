@@ -1,6 +1,9 @@
 const express = require('express');
 const { MongoClient, ObjectId } = require('mongodb');
 
+const path = require('path');
+const fs = require('fs');
+
 const app = express();
 
 app.use(express.json());
@@ -22,7 +25,23 @@ app.use((req, res, next) => {
     next();
 });
 
+app.use('/images', function (req, res, next) {
+    var filePath = path.join(__dirname, 'images', req.url)
+    fs.stat(filePath, function (err, fileInfo) {
+        if (err || !fileInfo.isFile()) {
+            res.status(404);
+            res.send('Image not found');
+            return;
+        }
+        res.sendFile(filePath);
+    });
+});
+
+
+
 const uri = process.env.MONGODB_URI;
+
+
 
 const client = new MongoClient(uri);
 let db;

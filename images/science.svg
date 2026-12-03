@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#dff3ee"/>
+  <g fill="#0f5e4f" stroke="#0f5e4f">
+    <rect x="175" y="35" width="50" height="14" rx="4"/>
+    <path d="M182 49 h36 v55 l60 105 a14 14 0 0 1 -12 21 h-132 a14 14 0 0 1 -12 -21 l60 -105 z" fill="none" stroke-width="7"/>
+    <path d="M150 170 h100 l27 46 a8 8 0 0 1 -7 12 h-140 a8 8 0 0 1 -7 -12 z" fill="#3cc4a5" stroke="none"/>
+    <circle cx="190" cy="195" r="7" fill="#dff3ee" stroke="none"/>
+    <circle cx="215" cy="210" r="5" fill="#dff3ee" stroke="none"/>
+  </g>
+  <text x="200" y="275" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#0f5e4f" text-anchor="middle">Science Club</text>
+</svg>

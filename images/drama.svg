@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#fbe3e8"/>
+  <g fill="#8b1e3f" stroke="#8b1e3f">
+    <path d="M95 60 h100 v70 c0 45 -25 75 -50 75 c-25 0 -50 -30 -50 -75 z"/>
+    <circle cx="125" cy="105" r="10" fill="#fbe3e8" stroke="none"/>
+    <circle cx="165" cy="105" r="10" fill="#fbe3e8" stroke="none"/>
+    <path d="M120 150 q25 25 50 0" fill="none" stroke="#fbe3e8" stroke-width="6"/>
+    <path d="M205 80 h100 v70 c0 45 -25 75 -50 75 c-25 0 -50 -30 -50 -75 z" fill="#d94f70" stroke="none"/>
+    <circle cx="235" cy="125" r="10" fill="#fbe3e8" stroke="none"/>
+    <circle cx="275" cy="125" r="10" fill="#fbe3e8" stroke="none"/>
+    <path d="M230 185 q25 -25 50 0" fill="none" stroke="#fbe3e8" stroke-width="6"/>
+  </g>
+  <text x="200" y="275" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#8b1e3f" text-anchor="middle">Drama</text>
+</svg>

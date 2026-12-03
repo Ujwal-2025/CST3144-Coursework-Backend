@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f1e4c8"/>
+  <g fill="#3b2a1a" stroke="#3b2a1a">
+    <circle cx="200" cy="70" r="28"/>
+    <path d="M178 100 h44 l-8 20 h-28 z"/>
+    <path d="M186 120 h28 l14 90 h-56 z"/>
+    <rect x="150" y="210" width="100" height="22" rx="6"/>
+  </g>
+  <text x="200" y="275" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#3b2a1a" text-anchor="middle">Chess</text>
+</svg>

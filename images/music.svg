@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#e8e0f7"/>
+  <g fill="#4b2a8a" stroke="#4b2a8a">
+    <ellipse cx="160" cy="185" rx="30" ry="22" transform="rotate(-20 160 185)"/>
+    <ellipse cx="260" cy="165" rx="30" ry="22" transform="rotate(-20 260 165)"/>
+    <rect x="182" y="55" width="9" height="130"/>
+    <rect x="282" y="35" width="9" height="130"/>
+    <path d="M182 55 L291 35 L291 62 L182 82 z"/>
+  </g>
+  <text x="200" y="275" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#4b2a8a" text-anchor="middle">Music</text>
+</svg>
