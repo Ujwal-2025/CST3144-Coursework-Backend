@@ -10,7 +10,8 @@ app.use(express.json());
 app.use(function (req, res, next) {
     console.log("In comes a " + req.method + " to " + req.url + " at " + new Date());
     next();
-})
+});
+
 //configure cors
 app.use((req, res, next) => {
     res.setHeader('Access-Control-Allow-Origin', '*');
@@ -26,7 +27,7 @@ app.use((req, res, next) => {
 });
 
 app.use('/images', function (req, res, next) {
-    var filePath = path.join(__dirname, 'images', req.url)
+    var filePath = path.join(__dirname, 'images', req.url);
     fs.stat(filePath, function (err, fileInfo) {
         if (err || !fileInfo.isFile()) {
             res.status(404);
@@ -37,18 +38,14 @@ app.use('/images', function (req, res, next) {
     });
 });
 
-
-
 const uri = process.env.MONGODB_URI;
-
-
 
 const client = new MongoClient(uri);
 let db;
 async function startServer() {
     try {
         await client.connect();
-        console.log('connected successfully to mongooodb');
+        console.log('connected successfully to MongoDB');
 
         db = client.db('Webstore');
 
