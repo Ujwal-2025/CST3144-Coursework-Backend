@@ -139,7 +139,7 @@ async function startServer() {
             try {
                 const q = req.query.q;
                 const lessons = await db.collection('lessons').find({}).toArray();
-                const results = lesson.filter(function (lesson) {
+                const results = lessons.filter(function (lesson) {
                     return lesson.subject.indexOf(q) !== -1 ||
                         lesson.location.indexOf(q) !== -1 ||
                         lesson.price === parseInt(q) ||
