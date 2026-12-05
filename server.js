@@ -139,7 +139,7 @@ async function startServer() {
             try {
                 const q = req.query.q;
                 const lessons = await db.collection('lessons').find({}).toArray();
-                const results = lessons.filter(function (lesson) {
+                const results = lesson.filter(function (lesson) {
                     return lesson.subject.indexOf(q) !== -1 ||
                         lesson.location.indexOf(q) !== -1 ||
                         lesson.price === parseInt(q) ||
@@ -157,6 +157,11 @@ async function startServer() {
             res.send('Page Not Found');
         });
 
+        //error handler
+        app.use(function (err, req, res, next) {
+            console.error(err);
+            res.status(500).send({ error: 'Server Error' });
+        });
 
         const port = process.env.PORT || 6001;
 
