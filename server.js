@@ -56,7 +56,7 @@ async function startServer() {
 
         //root path
         app.get('/', (req, res) => {
-            res.send('select a collection, e.g., /collection/messages');
+            res.send('select a collection, e.g., /collection/lessons');
         });
 
         app.param('collectionName', (req, res, next, collectionName) => {
@@ -90,7 +90,7 @@ async function startServer() {
         app.get('/collection/:collectionName/:id', async (req, res, next) => {
             try {
                 if (!ObjectId.isValid(req.params.id)) {
-                    return res.status(400).send({ msg: 'invalid output' });
+                    return res.status(400).send({ msg: 'invalid object id' });
                 }
 
                 const result = await req.collection.findOne({
