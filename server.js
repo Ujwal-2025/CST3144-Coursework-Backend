@@ -40,6 +40,11 @@ app.use('/images', function (req, res, next) {
 
 const uri = process.env.MONGODB_URI;
 
+if (!uri) {
+    console.error('MONGODB_URI is not set');
+    process.exit(1);
+}
+
 const client = new MongoClient(uri);
 let db;
 async function startServer() {
@@ -129,6 +134,23 @@ async function startServer() {
                 next(err);
             }
         });
+        //search lessons
+        app.get('/search', async (req, res, next) => {
+            try {
+                const q = req.query.q;
+                const lessons = await db.collection('lessons').find({}).toArray();
+                const results = lessons.filter(function (lesson) {
+                    return lesson.subject.indexOf(q) !== -1 ||
+                        lesson.location.indexOf(q) !== -1 ||
+                        lesson.price === parseInt(q) ||
+                        lesson.availableSpaces === parseInt(q);
+                });
+                res.send(results);
+            } catch (err) {
+                next(err);
+            }
+        });
+
 
         app.use(function (req, res, next) {
             res.status(404);
