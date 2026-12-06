@@ -137,11 +137,11 @@ async function startServer() {
         //search lessons
         app.get('/search', async (req, res, next) => {
             try {
-                const q = req.query.q;
+                const q = (req.query.q || '').toLowerCase();
                 const lessons = await db.collection('lessons').find({}).toArray();
                 const results = lessons.filter(function (lesson) {
-                    return lesson.subject.indexOf(q) !== -1 ||
-                        lesson.location.indexOf(q) !== -1 ||
+                    return lesson.subject.toLowerCase().indexOf(q) !== -1 ||
+                        lesson.location.toLowerCase().indexOf(q) !== -1 ||
                         lesson.price === parseInt(q) ||
                         lesson.availableSpaces === parseInt(q);
                 });
